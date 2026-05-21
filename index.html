@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>vibrefree-GAMER</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-QLf7yMiWWUwGZDWfXUYxP5qxcQ8oJ4G0dbj1j5MAchoa6FG9HPDlN6BCL0An2s6hFQV3RNyGJDEkG0DcnkhiqA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scene">
+    <div class="glow-layer"></div>
+    <div class="grid-layer"></div>
+    <div class="particles-layer"></div>
+  </div>
+  <header class="navbar">
+    <div class="logo-card">
+      <div class="logo-mark">
+        <img src="gaimg.jpg" alt="vibefree logo" />
+      </div>
+      <div>
+        <p class="logo-caption">vibefree</p>
+        <span>gaming and streaming</span>
+  
+      </div>
+    </div>
+    <nav class="links">
+      <a class="link" href="https://www.youtube.com/@LouassefMouhammed" target="_blank" rel="noreferrer">channel</a>
+      <a class="link" href="https://kick.com/vibefree" target="_blank" rel="noreferrer">Kick</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="hero-copy">
+      <span class="hero-badge">Modern Gaming Interface</span>
+      <h1>Build a bold player profile with animated neon UI.</h1>
+      <p>Showcase your skills, channel links, and gaming personality with a futuristic landing page and motion-rich effects.</p>
+
+      <div class="hero-actions">
+        <a class="button primary" href="https://www.youtube.com/@LouassefMouhammed" target="_blank" rel="noreferrer">YouTube</a>
+        <a class="button secondary" href="https://kick.com/vibefree" target="_blank" rel="noreferrer">Kick</a>
+      </div>
+    </section>
+
+    <section class="hero-card">
+      <div class="card-overlay"></div>
+      <div class="card-frame"></div>
+      <div class="avatar-wrap">
+        <div class="avatar-ring"></div>
+        <div class="avatar">
+          <img src="CD.png" alt="vibefree avatar" />
+        </div>
+      </div>
+      <div class="card-stats">
+        <div class="stat-card">
+          <span>Wins</span>
+          <strong>50+</strong>
+        </div>
+        <div class="stat-card">
+          <span>Followers</span>
+          <strong>10+</strong>
+        </div>
+        <div class="stat-card">
+          <span>Intelligence</span>
+          <strong>99%</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="features">
+    <div class="section-title">
+      <p>My Strengths</p>
+      <h2>Skills as a competitive gaming UI player</h2>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <h3>Interactive UI</h3>
+        <p>Create smooth, responsive gaming dashboards and stream overlays with neon style.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Advanced Motion</h3>
+        <p>Animate screens, titles, and backgrounds using GSAP for a premium experience.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Game Characters</h3>
+        <p>Present character-inspired backgrounds and energy visuals for modern gamers.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="showcase">
+    <div class="showcase-card showcase-left">
+      <div class="showcase-title">Champion</div>
+      <p>Elite avatar style with glowing armor visuals and speed motion.</p>
+    </div>
+    <div class="showcase-card showcase-right">
+      <div class="showcase-title">Neon Arena</div>
+      <p>Dark futuristic backdrop with kinetic lights and depth effects.</p>
+    </div>
+  </section>
+
+  <section class="preview-section">
+    <div class="section-title">
+      <p>Video Preview</p>
+      <h2>Watch the cinematic gaming UI demo</h2>
+    </div>
+    <div class="preview-grid">
+      <article class="preview-card">
+        <div class="preview-thumb">
+          <div class="play-button">▶</div>
+        </div>
+        <div class="preview-copy">
+          <h3>Cinematic Gaming UI Demo</h3>
+          <p>Experience the energy with a sample gameplay preview and interface walkthrough.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="register-section">
+    <div class="register-card">
+      <div class="register-copy">
+        <p>Join the Platform</p>
+        <h2>Register your gaming profile</h2>
+        <p>Sign up now to get access to exclusive streaming updates, platform alerts, and member-only events.</p>
+      </div>
+      <form class="register-form" id="registerForm">
+        <label>
+          Username
+          <input type="text" name="username" placeholder="Enter your username" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="Enter your email" required />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Choose a strong password" required />
+        </label>
+        <button type="button" class="button google-button" id="googleSignIn">تسجيل دخول بحساب Google</button>
+        <button type="submit" class="button primary">Create Account</button>
+        <p class="register-feedback" id="registerFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Mohamed Gamer — modern gaming presence with YouTube and Kick links.</p>
+  </footer>
+</body>
+</html>
